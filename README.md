@@ -1,34 +1,12 @@
-# Mobilis Woodworking — site statique
+# Mobilis Woodworking — version moderne v2
 
-Version HTML/CSS/JS prête à tester avec GitHub Pages ou à envoyer sur un hébergeur.
+Site statique HTML/CSS/JS prêt pour GitHub Pages ou Hostinger.
 
-## Fichiers
-- `index.html`
-- `styles.css`
-- `script.js`
-- `assets/mobilis-logo-original.jpeg`
+## Mettre à jour GitHub
+Dans ton repo GitHub, remplace les anciens fichiers par ceux-ci :
+- index.html
+- styles.css
+- script.js
+- dossier assets
 
-## Tester en local
-Ouvre simplement `index.html` dans ton navigateur.
-
-## Mettre sur GitHub Pages
-1. Crée un repo GitHub, par exemple `mobilis-woodworking`.
-2. Envoie tous les fichiers du dossier à la racine du repo.
-3. Va dans **Settings > Pages**.
-4. Dans **Build and deployment**, choisis :
-   - Source: `Deploy from a branch`
-   - Branch: `main`
-   - Folder: `/root`
-5. Clique sur **Save**.
-6. GitHub te donnera un lien du type :
-   `https://ton-user.github.io/mobilis-woodworking/`
-
-## À modifier ensuite
-Dans `index.html`, remplace :
-- les textes
-- les prix
-- les liens Etsy
-- le courriel et le téléphone
-- les photos Unsplash par tes vraies photos
-
-Les images actuelles viennent d’Unsplash et servent de visuels temporaires.
+Puis clique Commit changes. GitHub Pages met 1 à 3 minutes à se mettre à jour.
