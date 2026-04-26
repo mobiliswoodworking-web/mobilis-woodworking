@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobilis Woodworking — Ébénisterie sur mesure au Québec</title>
+  <meta name="description" content="Mobilis Woodworking crée du mobilier sur mesure et des objets en bois faits à la main au Québec." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Mobilis Woodworking - Accueil">
+      <img src="assets/mobilis-logo-original.jpeg" alt="Mobilis Woodworking" />
+    </a>
+
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#sur-mesure">Sur mesure</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-dark header-cta" href="#contact">Demander une soumission</a>
+  </header>
+
+  <main id="accueil">
+    <section class="hero" aria-label="Galerie principale">
+      <button class="slider-btn slider-prev" aria-label="Image précédente">‹</button>
+
+      <div class="hero-slide active" data-title="Le bois, sobrement." data-label="Ébénisterie sur mesure — Québec" data-button="Voir les réalisations">
+        <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1800&q=85" alt="Table en bois massif dans un intérieur minimaliste" />
+      </div>
+      <div class="hero-slide" data-title="Pensé pour durer." data-label="Meubles uniques — faits à la main" data-button="Découvrir le sur mesure">
+        <img src="https://images.unsplash.com/photo-1602872030490-4a484a7b3ba6?auto=format&fit=crop&w=1800&q=85" alt="Mobilier en bois dans un salon moderne" />
+      </div>
+      <div class="hero-slide" data-title="Détails justes." data-label="Objets en bois — petites séries" data-button="Voir la boutique">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1800&q=85" alt="Intérieur chaleureux avec mobilier en bois" />
+      </div>
+
+      <div class="hero-copy">
+        <p id="hero-label">Ébénisterie sur mesure — Québec</p>
+        <h1 id="hero-title">Le bois, sobrement.</h1>
+        <a id="hero-button" class="btn btn-light" href="#realisations">Voir les réalisations</a>
+      </div>
+
+      <div class="hero-thumbs" aria-label="Choisir une image">
+        <button class="thumb active" data-index="0" aria-label="Voir la première image">
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=220&q=75" alt="" />
+        </button>
+        <button class="thumb" data-index="1" aria-label="Voir la deuxième image">
+          <img src="https://images.unsplash.com/photo-1602872030490-4a484a7b3ba6?auto=format&fit=crop&w=220&q=75" alt="" />
+        </button>
+        <button class="thumb" data-index="2" aria-label="Voir la troisième image">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=220&q=75" alt="" />
+        </button>
+      </div>
+
+      <button class="slider-btn slider-next" aria-label="Image suivante">›</button>
+    </section>
+
+    <section class="section projects" id="realisations">
+      <div class="section-heading">
+        <h2>Réalisations</h2>
+      </div>
+
+      <div class="project-grid">
+        <a class="image-card" href="#contact">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Table à manger en bois" />
+          <div><span>Table à manger</span><span>→</span></div>
+        </a>
+        <a class="image-card" href="#contact">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Meuble média en bois" />
+          <div><span>Meuble média</span><span>→</span></div>
+        </a>
+        <a class="image-card" href="#contact">
+          <img src="https://images.unsplash.com/photo-1584622781867-4294fbd6a09f?auto=format&fit=crop&w=900&q=80" alt="Vanité de salle de bain en bois" />
+          <div><span>Vanité</span><span>→</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="split" id="sur-mesure">
+      <div class="split-image">
+        <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1200&q=85" alt="Atelier d'ébénisterie avec outils et bois" />
+      </div>
+      <div class="split-copy">
+        <h2>Pensé pour durer.</h2>
+        <p>Du bois massif, des détails justes et un savoir-faire local.</p>
+        <a class="btn btn-dark" href="#contact">Parler de votre projet</a>
+      </div>
+    </section>
+
+    <section class="section shop" id="boutique">
+      <div class="section-heading">
+        <h2>Petits objets</h2>
+        <a href="#" class="quiet-link">Voir la boutique Etsy →</a>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80" alt="Support téléphone en bois" />
+          <div><span>Support téléphone</span><strong>45 $</strong></div>
+        </article>
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1604079628040-94301bb21b91?auto=format&fit=crop&w=700&q=80" alt="Planche à découper en bois" />
+          <div><span>Planche à découper</span><strong>85 $</strong></div>
+        </article>
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80" alt="Sous-verres en bois" />
+          <div><span>Sous-verres</span><strong>35 $</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="apropos">
+      <p class="eyebrow">À propos</p>
+      <h2>Un atelier, une approche simple.</h2>
+      <p>Mobilis Woodworking crée des meubles sur mesure et des objets en bois faits à la main au Québec.</p>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-brand">
+      <img src="assets/mobilis-logo-original.jpeg" alt="Mobilis Woodworking" />
+    </div>
+
+    <div class="footer-contact">
+      <p>Québec, QC</p>
+      <p><a href="mailto:info@mobiliswoodworking.com">info@mobiliswoodworking.com</a></p>
+      <p><a href="tel:+14185551240">418 555-1240</a></p>
+    </div>
+
+    <form class="newsletter">
+      <label for="email">Restez inspiré.</label>
+      <div>
+        <input id="email" type="email" placeholder="Votre courriel" />
+        <button type="submit" aria-label="S'inscrire">→</button>
+      </div>
+    </form>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
